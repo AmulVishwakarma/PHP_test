@@ -1,0 +1,11 @@
+id,dish_name,category,food_type,price,available_date,description
+1,"Fried Rice",Vegetarian,Chinese,150.00,2026-12-03,"Chinese Veg fried rice"
+2,Pizza,Non-Vegetarian,Italian,450.00,2026-12-02,"Italian Non veg pizza"
+3,Burger,Non-Vegetarian,American,250.00,2026-12-02,"American Non veg burger"
+4,Dosa,Vegetarian,"South Indian",100.00,2026-12-03,"South Indian dosa"
+5,Pasta,Vegetarian,Italian,400.00,2026-12-01,"Italian veg pasta"
+6,Idli,Vegetarian,"South Indian",150.00,2026-12-02,"South Indian Idli"
+7,Thekua,Vegetarian,Bihari,100.00,2026-12-03,"Bihari biscuit thekua"
+8,"Butter chicken",Non-Vegetarian,Punjabi,450.00,2026-12-03,"punjabi butter chicken"
+9,"Chicken lollipop",Non-Vegetarian,Indian,350.00,2026-12-03,"Indian Chicken lollipop"
+10,Taco,Non-Vegetarian,Italian,1250.00,2026-12-03,"Italian non veg taco"
